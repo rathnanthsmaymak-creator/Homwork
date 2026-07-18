@@ -1,0 +1,53 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.container { max-width: 800px; margin: auto; }
+
+.card {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ส่วน Header */
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #3498db;
+}
+
+h1 { margin: 0; color: #2c3e50; }
+h2 { color: #34495e; border-bottom: 3px solid #3498db; display: inline-block; padding-bottom: 5px; margin-bottom: 15px; }
+
+/* Grid layout สำหรับ Education */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+/* ดีไซน์ปุ่ม Skill */
+.skills-tags span {
+    display: inline-block;
+    background: #e1f5fe;
+    color: #0288d1;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    font-weight: 600;
+}
+
+/* ปรับแต่งส่วน Contact */
+.contact-info p { margin: 8px 0; }
+.contact-info a { color: #3498db; text-decoration: none; }
